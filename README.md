@@ -7,8 +7,9 @@ por su RUC o CI.
 ## Requisitos
 
 - Node.js 22 o superior.
-- CommonJS (`require`). El cliente usa el `fetch` nativo de Node.js y no
-  instala dependencias adicionales.
+- CommonJS (`require`) y ES Modules (`import`). Incluye declaraciones para
+  TypeScript. El cliente usa el `fetch` nativo de Node.js y no instala
+  dependencias adicionales.
 
 ## Instalación
 
@@ -18,6 +19,22 @@ npm install tu-ruc-js-client
 
 ```javascript
 const { getContribuyenteBySearch, getContribuyenteByRucOrCI } = require('tu-ruc-js-client');
+```
+
+En ES Modules (Node.js):
+
+```javascript
+import { getContribuyenteBySearch, getContribuyenteByRucOrCI } from 'tu-ruc-js-client';
+```
+
+En TypeScript no hace falta instalar un paquete `@types` separado:
+
+```typescript
+import { getContribuyenteBySearch, type Contribuyente } from 'tu-ruc-js-client';
+
+async function buscar(): Promise<Contribuyente[]> {
+  return getContribuyenteBySearch('ejemplo');
+}
 ```
 
 ## Uso

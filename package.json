@@ -19,6 +19,7 @@
     "CHANGELOG.md"
   ],
   "main": "src/index.js",
+  "types": "src/index.d.ts",
   "scripts": {
     "start": "node src/index.js",
     "lint": "oxlint --deny-warnings . && eslint . --max-warnings 0",
@@ -34,7 +35,8 @@
     "eslint-plugin-jsdoc": "65.3.1",
     "jest": "30.5.2",
     "oxfmt": "0.72.0",
-    "oxlint": "1.87.0"
+    "oxlint": "1.87.0",
+    "typescript": "6.0.3"
   },
   "engines": {
     "node": ">=22"
