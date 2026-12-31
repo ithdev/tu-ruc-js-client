@@ -29,7 +29,8 @@ npm run format
 Las pruebas ejercitan las funciones exportadas y simulan únicamente la frontera
 HTTP; no consultan el servicio en producción. `test:package` crea un tarball, lo
 instala sin dependencias de desarrollo en un directorio temporal y comprueba que
-sus funciones públicas puedan cargarse con `require()`.
+sus funciones públicas puedan cargarse con `require()` e `import` y que un
+consumidor TypeScript estricto reconozca sus tipos en ambos sistemas de módulos.
 
 ## Lint y formato
 
